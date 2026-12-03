@@ -1,7 +1,7 @@
 name: fadwa
 description: تطبيق فَدوة FADWA التجريبي للمراسلة بواجهة عربية
 publish_to: 'none'
-version: 0.4.0+4
+version: 0.4.1+5
 environment:
   sdk: '>=3.3.0 <4.0.0'
 dependencies:

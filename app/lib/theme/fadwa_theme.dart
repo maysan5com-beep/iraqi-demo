@@ -40,7 +40,7 @@ class FadwaTheme {
       ),
       filledButtonTheme: FilledButtonThemeData(style: FilledButton.styleFrom(minimumSize: const Size.fromHeight(52), shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)))),
       navigationBarTheme: NavigationBarThemeData(backgroundColor: x.glass, indicatorColor: scheme.primary.withValues(alpha: 0.14), elevation: 0),
-      pageTransitionsTheme: const PageTransitionsTheme(builders: {
+      pageTransitionsTheme: PageTransitionsTheme(builders: {
         TargetPlatform.android: FadeForwardsPageTransitionsBuilder(),
         TargetPlatform.iOS: CupertinoPageTransitionsBuilder(),
       }),
