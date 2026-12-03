@@ -21,6 +21,9 @@ jobs:
       - name: Generate Android platform project
         working-directory: app
         run: flutter create . --platforms=android --org iq.iraqi
+      - name: Remove generated template test
+        working-directory: app
+        run: rm -f test/widget_test.dart
       - name: Set app display name
         working-directory: app
         run: sed -i 's/android:label="iraqi"/android:label="عراقي IRAQI"/' android/app/src/main/AndroidManifest.xml
