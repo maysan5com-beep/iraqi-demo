@@ -67,7 +67,6 @@ class _HomeScreenState extends State<HomeScreen> {
 
   @override
   Widget build(BuildContext context) {
-    final titles = ['المحادثات', 'جهات الاتصال', 'المكالمات', 'الإعدادات'];
     return Scaffold(
       appBar: AppBar(toolbarHeight: 68, titleSpacing: 16, title: Row(children: [
         Container(width: 42, height: 42, decoration: BoxDecoration(color: _green, borderRadius: BorderRadius.circular(14)), child: const Center(child: Text('ع', style: TextStyle(color: Colors.white, fontSize: 27, fontWeight: FontWeight.w900)))),
