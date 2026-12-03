@@ -1,0 +1,90 @@
+{
+  "name": "FADWA Bubbles v1",
+  "style": "Brand bubble character, 5px round strokes, flat fills, white caption pill",
+  "stickers": [
+    {
+      "id": "sticker-01-joy",
+      "emotion": "joy",
+      "ar": "هلا بيك",
+      "en": "Hala bik",
+      "file": "PNG/sticker-01-joy.png"
+    },
+    {
+      "id": "sticker-02-sad",
+      "emotion": "sad",
+      "ar": "زعلان شوية",
+      "en": "A bit sad",
+      "file": "PNG/sticker-02-sad.png"
+    },
+    {
+      "id": "sticker-03-surprised",
+      "emotion": "surprised",
+      "ar": "شنو هاي؟!",
+      "en": "What is this?!",
+      "file": "PNG/sticker-03-surprised.png"
+    },
+    {
+      "id": "sticker-04-love",
+      "emotion": "love",
+      "ar": "اتدلل",
+      "en": "You are sweet",
+      "file": "PNG/sticker-04-love.png"
+    },
+    {
+      "id": "sticker-05-party",
+      "emotion": "party",
+      "ar": "مبروك!",
+      "en": "Congratulations!",
+      "file": "PNG/sticker-05-party.png"
+    },
+    {
+      "id": "sticker-06-wink",
+      "emotion": "wink",
+      "ar": "تمام",
+      "en": "All good",
+      "file": "PNG/sticker-06-wink.png"
+    },
+    {
+      "id": "sticker-07-sleepy",
+      "emotion": "sleepy",
+      "ar": "تصبح على خير",
+      "en": "Good night",
+      "file": "PNG/sticker-07-sleepy.png"
+    },
+    {
+      "id": "sticker-08-cool",
+      "emotion": "cool",
+      "ar": "كفو",
+      "en": "Respect",
+      "file": "PNG/sticker-08-cool.png"
+    },
+    {
+      "id": "sticker-09-laugh",
+      "emotion": "laugh",
+      "ar": "ضحكتني",
+      "en": "You made me laugh",
+      "file": "PNG/sticker-09-laugh.png"
+    },
+    {
+      "id": "sticker-10-thanks",
+      "emotion": "thanks",
+      "ar": "عاشت إيدك",
+      "en": "Thank you",
+      "file": "PNG/sticker-10-thanks.png"
+    },
+    {
+      "id": "sticker-11-thinking",
+      "emotion": "thinking",
+      "ar": "شنو رايك؟",
+      "en": "What do you think?",
+      "file": "PNG/sticker-11-thinking.png"
+    },
+    {
+      "id": "sticker-12-eid",
+      "emotion": "eid",
+      "ar": "عيدكم مبارك",
+      "en": "Eid Mubarak",
+      "file": "PNG/sticker-12-eid.png"
+    }
+  ]
+}

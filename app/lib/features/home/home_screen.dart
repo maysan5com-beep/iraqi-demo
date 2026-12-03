@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
+import '../../theme/fadwa_colors.dart';
 
-const _green = Color(0xFF087F5B);
+const _green = FadwaPalette.primary;
 
 class _Chat {
   _Chat(this.name, this.message, this.time, this.color, {this.unread = 0, this.online = false, this.verified = false});
@@ -30,7 +31,7 @@ class _HomeScreenState extends State<HomeScreen> {
     _Chat('سارة', 'شكراً جزيلاً 🌹', 'أمس', const Color(0xFFB46D8C), online: true),
     _Chat('قناة أخبار ميسان', 'آخر الأخبار المحلية لهذا اليوم', 'أمس', const Color(0xFF16856D), verified: true),
     _Chat('حيدر كريم', 'أرسل ملفاً', 'الثلاثاء', const Color(0xFF7568A8)),
-    _Chat('قناة عراقي الرسمية', 'أهلاً بكم في مجتمع عراقي', 'الاثنين', const Color(0xFFB18A36), verified: true),
+    _Chat('قناة فَدوة الرسمية', 'أهلاً بكم في مجتمع فَدوة', 'الاثنين', const Color(0xFFB18A36), verified: true),
   ];
 
   @override
@@ -68,8 +69,8 @@ class _HomeScreenState extends State<HomeScreen> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(toolbarHeight: 68, titleSpacing: 16, title: Row(children: [
-        Container(width: 42, height: 42, decoration: BoxDecoration(color: _green, borderRadius: BorderRadius.circular(14)), child: const Center(child: Text('ع', style: TextStyle(color: Colors.white, fontSize: 27, fontWeight: FontWeight.w900)))),
-        const SizedBox(width: 10), const Column(crossAxisAlignment: CrossAxisAlignment.start, mainAxisSize: MainAxisSize.min, children: [Text('عراقي', style: TextStyle(fontWeight: FontWeight.w900, fontSize: 21, height: 1.1)), Text('IRAQI • تواصل يجمعنا', style: TextStyle(fontSize: 10, color: _green, letterSpacing: .5))]),
+        ClipRRect(borderRadius: BorderRadius.circular(13), child: Image.asset('assets/brand/fadwa-icon-small.png', width: 42, height: 42, fit: BoxFit.cover)),
+        const SizedBox(width: 10), const Column(crossAxisAlignment: CrossAxisAlignment.start, mainAxisSize: MainAxisSize.min, children: [Text('فَدوة', style: TextStyle(fontWeight: FontWeight.w900, fontSize: 21, height: 1.1)), Text('FADWA • تواصل يجمعنا', style: TextStyle(fontSize: 10, color: _green, letterSpacing: .5))]),
       ]), actions: [IconButton(onPressed: () => setState(() => _tab = 3), icon: const Icon(Icons.qr_code_scanner_rounded)), const SizedBox(width: 4)]),
       body: IndexedStack(index: _tab, children: [
         _chatsPage(), _contactsPage(), _callsPage(), _settingsPage(),
@@ -98,7 +99,7 @@ class _HomeScreenState extends State<HomeScreen> {
 
   Widget _callsPage() => ListView(padding: const EdgeInsets.all(16), children: [const Text('المكالمات', style: TextStyle(fontSize: 21, fontWeight: FontWeight.bold)), const SizedBox(height: 12), ...['أحمد محمد', 'سارة'].map((n) => ListTile(leading: const CircleAvatar(child: Icon(Icons.person)), title: Text(n), subtitle: const Text('لا توجد مكالمات فعلية في النسخة التجريبية'), trailing: const Icon(Icons.call_outlined))) ]);
 
-  Widget _settingsPage() => ListView(padding: const EdgeInsets.all(16), children: [Container(padding: const EdgeInsets.all(18), decoration: BoxDecoration(color: _green, borderRadius: BorderRadius.circular(20)), child: const Row(children: [CircleAvatar(radius: 27, backgroundColor: Colors.white, child: Icon(Icons.person, color: _green, size: 30)), SizedBox(width: 12), Column(crossAxisAlignment: CrossAxisAlignment.start, children: [Text('مستخدم تجريبي', style: TextStyle(color: Colors.white, fontSize: 18, fontWeight: FontWeight.bold)), Text('@iraqi_user', style: TextStyle(color: Colors.white70))])])), const SizedBox(height: 12), _setting(Icons.person_outline, 'تعديل الملف الشخصي'), _setting(Icons.lock_outline, 'الخصوصية والأمان'), _setting(Icons.devices, 'الأجهزة'), _setting(Icons.notifications_none, 'الإشعارات'), _setting(Icons.language, 'اللغة'), _setting(Icons.info_outline, 'حول عراقي • إصدار تجريبي 0.2')]);
+  Widget _settingsPage() => ListView(padding: const EdgeInsets.all(16), children: [Container(padding: const EdgeInsets.all(18), decoration: BoxDecoration(color: _green, borderRadius: BorderRadius.circular(20)), child: const Row(children: [CircleAvatar(radius: 27, backgroundColor: Colors.white, child: Icon(Icons.person, color: _green, size: 30)), SizedBox(width: 12), Column(crossAxisAlignment: CrossAxisAlignment.start, children: [Text('مستخدم تجريبي', style: TextStyle(color: Colors.white, fontSize: 18, fontWeight: FontWeight.bold)), Text('@fadwa_user', style: TextStyle(color: Colors.white70))])])), const SizedBox(height: 12), _setting(Icons.person_outline, 'تعديل الملف الشخصي'), _setting(Icons.lock_outline, 'الخصوصية والأمان'), _setting(Icons.devices, 'الأجهزة'), _setting(Icons.notifications_none, 'الإشعارات'), _setting(Icons.language, 'اللغة'), _setting(Icons.info_outline, 'حول فَدوة FADWA • إصدار تجريبي 0.4')]);
 
   Widget _setting(IconData icon, String title) => ListTile(leading: Icon(icon, color: _green), title: Text(title), trailing: const Icon(Icons.chevron_left));
 }

@@ -1,28 +1,16 @@
 import 'package:flutter/material.dart';
 import 'features/home/home_screen.dart';
+import 'theme/fadwa_theme.dart';
 
-class IraqiApp extends StatelessWidget {
-  const IraqiApp({super.key});
-
+class FadwaApp extends StatelessWidget {
+  const FadwaApp({super.key});
   @override
-  Widget build(BuildContext context) {
-    const green = Color(0xFF087F5B);
-    return MaterialApp(
-      title: 'عراقي IRAQI',
-      debugShowCheckedModeBanner: false,
-      theme: ThemeData(
-        useMaterial3: true,
-        colorScheme: ColorScheme.fromSeed(seedColor: green, brightness: Brightness.light),
-        scaffoldBackgroundColor: const Color(0xFFF5F7F6),
-        appBarTheme: const AppBarTheme(backgroundColor: Colors.white, foregroundColor: Color(0xFF173D32), elevation: 0),
-        fontFamily: 'Roboto',
-      ),
-      darkTheme: ThemeData(
-        useMaterial3: true,
-        colorScheme: ColorScheme.fromSeed(seedColor: const Color(0xFF19A77A), brightness: Brightness.dark),
-        fontFamily: 'Roboto',
-      ),
-      home: const Directionality(textDirection: TextDirection.rtl, child: HomeScreen()),
-    );
-  }
+  Widget build(BuildContext context) => MaterialApp(
+    title: 'فَدوة FADWA',
+    debugShowCheckedModeBanner: false,
+    theme: FadwaTheme.light(arabic: true),
+    darkTheme: FadwaTheme.dark(arabic: true),
+    themeMode: ThemeMode.system,
+    home: const Directionality(textDirection: TextDirection.rtl, child: HomeScreen()),
+  );
 }

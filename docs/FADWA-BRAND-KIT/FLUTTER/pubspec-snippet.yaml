@@ -1,0 +1,32 @@
+# Merge into your pubspec.yaml
+dependencies:
+  flutter_svg: ^2.0.10
+
+dev_dependencies:
+  flutter_launcher_icons: ^0.14.1
+  flutter_native_splash: ^2.4.1
+
+flutter:
+  assets:
+    - assets/icons/
+    - assets/splash/
+  fonts:
+    - family: Magnet          # copy files from TYPOGRAPHY/MAGNET/ to assets/fonts/
+      fonts:
+        - asset: assets/fonts/OTMagnetArabic-Thin-Trial.ttf
+          weight: 100
+        - asset: assets/fonts/OTMagnetArabic-Light-Trial.ttf
+          weight: 300
+        - asset: assets/fonts/OTMagnetArabic-Regular-Trial.ttf
+          weight: 400
+        - asset: assets/fonts/OTMagnetArabic-Medium-Trial.ttf
+          weight: 500
+        - asset: assets/fonts/OTMagnetArabic-Bold-Trial.ttf
+          weight: 700
+        - asset: assets/fonts/OTMagnetArabic-Black-Trial.ttf
+          weight: 900
+    - family: Inter           # fallback, SIL OFL - copy from TYPOGRAPHY/FALLBACK/
+      fonts:
+        - asset: assets/fonts/Inter-Regular.otf
+        - asset: assets/fonts/Inter-Bold.otf
+          weight: 700

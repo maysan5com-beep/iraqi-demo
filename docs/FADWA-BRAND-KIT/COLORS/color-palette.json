@@ -1,0 +1,199 @@
+{
+  "light": {
+    "background": {
+      "hex": "#F5F6FB",
+      "rgb": "rgb(245, 246, 251)"
+    },
+    "surface": {
+      "hex": "#FFFFFF",
+      "rgb": "rgb(255, 255, 255)"
+    },
+    "surfaceAlt": {
+      "hex": "#ECEEF7",
+      "rgb": "rgb(236, 238, 247)"
+    },
+    "border": {
+      "hex": "#E1E4F0",
+      "rgb": "rgb(225, 228, 240)"
+    },
+    "textPrimary": {
+      "hex": "#12142B",
+      "rgb": "rgb(18, 20, 43)"
+    },
+    "textSecondary": {
+      "hex": "#565B7A",
+      "rgb": "rgb(86, 91, 122)"
+    },
+    "primary": {
+      "hex": "#5B3DF5",
+      "rgb": "rgb(91, 61, 245)"
+    },
+    "secondary": {
+      "hex": "#0E9F9A",
+      "rgb": "rgb(14, 159, 154)"
+    },
+    "accent": {
+      "hex": "#FFB020",
+      "rgb": "rgb(255, 176, 32)"
+    },
+    "success": {
+      "hex": "#1E9E5A",
+      "rgb": "rgb(30, 158, 90)"
+    },
+    "warning": {
+      "hex": "#F59E0B",
+      "rgb": "rgb(245, 158, 11)"
+    },
+    "error": {
+      "hex": "#E5484D",
+      "rgb": "rgb(229, 72, 77)"
+    },
+    "bubbleOut": {
+      "hex": "#5B3DF5",
+      "rgb": "rgb(91, 61, 245)"
+    },
+    "bubbleOutText": {
+      "hex": "#FFFFFF",
+      "rgb": "rgb(255, 255, 255)"
+    },
+    "bubbleIn": {
+      "hex": "#FFFFFF",
+      "rgb": "rgb(255, 255, 255)"
+    },
+    "bubbleInText": {
+      "hex": "#12142B",
+      "rgb": "rgb(18, 20, 43)"
+    }
+  },
+  "dark": {
+    "background": {
+      "hex": "#0B0D17",
+      "rgb": "rgb(11, 13, 23)"
+    },
+    "surface": {
+      "hex": "#141728",
+      "rgb": "rgb(20, 23, 40)"
+    },
+    "surfaceAlt": {
+      "hex": "#1C2038",
+      "rgb": "rgb(28, 32, 56)"
+    },
+    "border": {
+      "hex": "#2A2F4D",
+      "rgb": "rgb(42, 47, 77)"
+    },
+    "textPrimary": {
+      "hex": "#F2F3FA",
+      "rgb": "rgb(242, 243, 250)"
+    },
+    "textSecondary": {
+      "hex": "#A3A8C6",
+      "rgb": "rgb(163, 168, 198)"
+    },
+    "primary": {
+      "hex": "#8C75FF",
+      "rgb": "rgb(140, 117, 255)"
+    },
+    "secondary": {
+      "hex": "#3CC9C3",
+      "rgb": "rgb(60, 201, 195)"
+    },
+    "accent": {
+      "hex": "#FFC247",
+      "rgb": "rgb(255, 194, 71)"
+    },
+    "success": {
+      "hex": "#3DD68C",
+      "rgb": "rgb(61, 214, 140)"
+    },
+    "warning": {
+      "hex": "#FFB84D",
+      "rgb": "rgb(255, 184, 77)"
+    },
+    "error": {
+      "hex": "#FF6B70",
+      "rgb": "rgb(255, 107, 112)"
+    },
+    "bubbleOut": {
+      "hex": "#5B3DF5",
+      "rgb": "rgb(91, 61, 245)"
+    },
+    "bubbleOutText": {
+      "hex": "#FFFFFF",
+      "rgb": "rgb(255, 255, 255)"
+    },
+    "bubbleIn": {
+      "hex": "#1C2038",
+      "rgb": "rgb(28, 32, 56)"
+    },
+    "bubbleInText": {
+      "hex": "#F2F3FA",
+      "rgb": "rgb(242, 243, 250)"
+    }
+  },
+  "brand": {
+    "primary": {
+      "hex": "#5B3DF5",
+      "rgb": "rgb(91, 61, 245)"
+    },
+    "primaryDark": {
+      "hex": "#4527D6",
+      "rgb": "rgb(69, 39, 214)"
+    },
+    "primaryLight": {
+      "hex": "#8C75FF",
+      "rgb": "rgb(140, 117, 255)"
+    },
+    "primarySoft": {
+      "hex": "#EEE9FF",
+      "rgb": "rgb(238, 233, 255)"
+    },
+    "secondary": {
+      "hex": "#0E9F9A",
+      "rgb": "rgb(14, 159, 154)"
+    },
+    "secondaryLight": {
+      "hex": "#3CC9C3",
+      "rgb": "rgb(60, 201, 195)"
+    },
+    "accent": {
+      "hex": "#FFB020",
+      "rgb": "rgb(255, 176, 32)"
+    },
+    "gradientStart": {
+      "hex": "#5B3DF5",
+      "rgb": "rgb(91, 61, 245)"
+    },
+    "gradientEnd": {
+      "hex": "#8C5BFF",
+      "rgb": "rgb(140, 91, 255)"
+    }
+  },
+  "contrast": {
+    "light": {
+      "textPrimary on background": 16.76,
+      "textSecondary on background": 6.13,
+      "textSecondary on surface": 6.62,
+      "primary on background": 5.67,
+      "bubbleOutText on bubbleOut": 6.12,
+      "bubbleInText on bubbleIn": 18.09,
+      "error on background": 3.63,
+      "success on background": 3.19
+    },
+    "dark": {
+      "textPrimary on background": 17.5,
+      "textSecondary on background": 8.28,
+      "textSecondary on surface": 7.59,
+      "primary on background": 5.63,
+      "bubbleOutText on bubbleOut": 6.12,
+      "bubbleInText on bubbleIn": 14.45,
+      "error on background": 7.0,
+      "success on background": 10.33
+    },
+    "special": {
+      "#FFFFFF on #5B3DF5 (button)": 6.12,
+      "#12142B on #FFB020 (accent button)": 9.89,
+      "#0B0D17 on #8C75FF (dark primary button)": 5.63
+    }
+  }
+}

@@ -1,4 +1,4 @@
-name: Build IRAQI Android APK
+name: Build FADWA Android APK
 
 on:
   workflow_dispatch:
@@ -6,6 +6,7 @@ on:
     branches: [main]
     paths:
       - 'app/**'
+      - 'android-brand-icons/**'
       - '.github/workflows/android-apk.yml'
 
 permissions:
@@ -17,41 +18,39 @@ jobs:
     steps:
       - name: Checkout source
         uses: actions/checkout@v4
-
       - name: Set up Flutter
         uses: subosito/flutter-action@v2
         with:
           channel: stable
           cache: true
-
       - name: Generate Android project
         working-directory: app
-        run: flutter create . --platforms=android --org iq.iraqi
-
+        run: flutter create . --platforms=android --org iq.fadwa
+      - name: Apply FADWA launcher icons
+        run: |
+          cp -R android-brand-icons/mipmap-* app/android/app/src/main/res/
+          cp android-brand-icons/values/ic_launcher_background.xml app/android/app/src/main/res/values/
+          mkdir -p app/android/app/src/main/res/mipmap-anydpi-v26
+          cp android-brand-icons/mipmap-anydpi-v26/ic_launcher.xml app/android/app/src/main/res/mipmap-anydpi-v26/
+      - name: Set Android app name
+        working-directory: app
+        run: sed -i 's/android:label="[^"]*"/android:label="فَدوة FADWA"/' android/app/src/main/AndroidManifest.xml
       - name: Remove generated placeholder test
         working-directory: app
         run: rm -f test/widget_test.dart
-
-      - name: Set Android app name
-        working-directory: app
-        run: sed -i 's/android:label="[^\"]*"/android:label="عراقي IRAQI"/' android/app/src/main/AndroidManifest.xml
-
       - name: Get dependencies
         working-directory: app
         run: flutter pub get
-
       - name: Analyze Dart source
         working-directory: app
         run: flutter analyze --no-fatal-infos --no-fatal-warnings
-
       - name: Build release APK
         working-directory: app
         run: flutter build apk --release
-
       - name: Upload APK artifact
         uses: actions/upload-artifact@v4
         with:
-          name: iraqi-demo-apk-v0.3
+          name: fadwa-android-apk-v0.4
           path: app/build/app/outputs/flutter-apk/app-release.apk
           if-no-files-found: error
           retention-days: 14

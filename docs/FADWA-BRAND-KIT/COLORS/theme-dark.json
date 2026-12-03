@@ -1,0 +1,18 @@
+{
+  "background": "#0B0D17",
+  "surface": "#141728",
+  "surfaceAlt": "#1C2038",
+  "border": "#2A2F4D",
+  "textPrimary": "#F2F3FA",
+  "textSecondary": "#A3A8C6",
+  "primary": "#8C75FF",
+  "secondary": "#3CC9C3",
+  "accent": "#FFC247",
+  "success": "#3DD68C",
+  "warning": "#FFB84D",
+  "error": "#FF6B70",
+  "bubbleOut": "#5B3DF5",
+  "bubbleOutText": "#FFFFFF",
+  "bubbleIn": "#1C2038",
+  "bubbleInText": "#F2F3FA"
+}

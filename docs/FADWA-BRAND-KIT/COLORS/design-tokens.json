@@ -1,0 +1,206 @@
+{
+  "$schema": "FADWA design tokens v1.0",
+  "color": {
+    "light": {
+      "background": "#F5F6FB",
+      "surface": "#FFFFFF",
+      "surfaceAlt": "#ECEEF7",
+      "border": "#E1E4F0",
+      "textPrimary": "#12142B",
+      "textSecondary": "#565B7A",
+      "primary": "#5B3DF5",
+      "secondary": "#0E9F9A",
+      "accent": "#FFB020",
+      "success": "#1E9E5A",
+      "warning": "#F59E0B",
+      "error": "#E5484D",
+      "bubbleOut": "#5B3DF5",
+      "bubbleOutText": "#FFFFFF",
+      "bubbleIn": "#FFFFFF",
+      "bubbleInText": "#12142B"
+    },
+    "dark": {
+      "background": "#0B0D17",
+      "surface": "#141728",
+      "surfaceAlt": "#1C2038",
+      "border": "#2A2F4D",
+      "textPrimary": "#F2F3FA",
+      "textSecondary": "#A3A8C6",
+      "primary": "#8C75FF",
+      "secondary": "#3CC9C3",
+      "accent": "#FFC247",
+      "success": "#3DD68C",
+      "warning": "#FFB84D",
+      "error": "#FF6B70",
+      "bubbleOut": "#5B3DF5",
+      "bubbleOutText": "#FFFFFF",
+      "bubbleIn": "#1C2038",
+      "bubbleInText": "#F2F3FA"
+    },
+    "brand": {
+      "primary": "#5B3DF5",
+      "primaryDark": "#4527D6",
+      "primaryLight": "#8C75FF",
+      "primarySoft": "#EEE9FF",
+      "secondary": "#0E9F9A",
+      "secondaryLight": "#3CC9C3",
+      "accent": "#FFB020",
+      "gradientStart": "#5B3DF5",
+      "gradientEnd": "#8C5BFF"
+    }
+  },
+  "typography": {
+    "fontFamily": {
+      "primary": "Magnet",
+      "fallbackLatin": "Inter",
+      "fallbackArabic": "DejaVu Sans"
+    },
+    "ar": {
+      "display": {
+        "weight": 900,
+        "size": 34,
+        "lineHeight": 46
+      },
+      "heading": {
+        "weight": 700,
+        "size": 22,
+        "lineHeight": 32
+      },
+      "body": {
+        "weight": 400,
+        "size": 16,
+        "lineHeight": 26
+      },
+      "caption": {
+        "weight": 500,
+        "size": 12,
+        "lineHeight": 18
+      }
+    },
+    "en": {
+      "display": {
+        "weight": 700,
+        "size": 34,
+        "lineHeight": 40,
+        "letterSpacing": -0.5
+      },
+      "heading": {
+        "weight": 700,
+        "size": 22,
+        "lineHeight": 28
+      },
+      "body": {
+        "weight": 400,
+        "size": 16,
+        "lineHeight": 24
+      },
+      "caption": {
+        "weight": 500,
+        "size": 12,
+        "lineHeight": 16,
+        "letterSpacing": 0.2
+      }
+    }
+  },
+  "radius": {
+    "xs": 6,
+    "sm": 10,
+    "md": 14,
+    "lg": 20,
+    "xl": 28,
+    "pill": 999,
+    "bubble": 20,
+    "bubbleTail": 6
+  },
+  "spacing": {
+    "xxs": 2,
+    "xs": 4,
+    "sm": 8,
+    "md": 12,
+    "lg": 16,
+    "xl": 24,
+    "xxl": 32,
+    "xxxl": 48
+  },
+  "elevation": {
+    "low": {
+      "y": 2,
+      "blur": 8,
+      "opacity": 0.06
+    },
+    "mid": {
+      "y": 8,
+      "blur": 24,
+      "opacity": 0.1
+    },
+    "high": {
+      "y": 16,
+      "blur": 40,
+      "opacity": 0.16
+    }
+  },
+  "glass": {
+    "light": {
+      "fill": "#FFFFFF",
+      "opacity": 0.62,
+      "blur": 24,
+      "border": "#FFFFFF",
+      "borderOpacity": 0.7
+    },
+    "dark": {
+      "fill": "#141728",
+      "opacity": 0.6,
+      "blur": 24,
+      "border": "#FFFFFF",
+      "borderOpacity": 0.08
+    },
+    "maxBlur": 30,
+    "note": "Never place body text directly on glass without a >=0.55 fill; keep blur<=30 for performance."
+  },
+  "motion": {
+    "fastMs": 120,
+    "baseMs": 220,
+    "slowMs": 360,
+    "curveStandard": [
+      0.2,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "curveEmphasized": [
+      0.3,
+      0.0,
+      0.1,
+      1.0
+    ],
+    "spring": {
+      "stiffness": 380,
+      "damping": 30
+    }
+  },
+  "haptics": {
+    "tap": "selectionClick",
+    "send": "lightImpact",
+    "sendFailed": "heavyImpact",
+    "toggle": "selectionClick",
+    "longPress": "mediumImpact",
+    "callAnswer": "mediumImpact",
+    "error": "vibrate"
+  },
+  "icon": {
+    "grid": 24,
+    "strokeWidth": 1.75,
+    "cap": "round",
+    "join": "round",
+    "cornerRadius": 2.5,
+    "padding": 3,
+    "sizes": [
+      20,
+      24,
+      28
+    ]
+  },
+  "touchTarget": {
+    "min": 44
+  }
+}

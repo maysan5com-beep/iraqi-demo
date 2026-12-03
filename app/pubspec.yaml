@@ -1,7 +1,7 @@
-name: iraqi
-description: تطبيق عراقي IRAQI التجريبي للمراسلة بواجهة عربية
+name: fadwa
+description: تطبيق فَدوة FADWA التجريبي للمراسلة بواجهة عربية
 publish_to: 'none'
-version: 0.3.0+3
+version: 0.4.0+4
 environment:
   sdk: '>=3.3.0 <4.0.0'
 dependencies:
@@ -15,3 +15,32 @@ dev_dependencies:
   flutter_lints: ^5.0.0
 flutter:
   uses-material-design: true
+
+  assets:
+    - assets/brand/
+    - assets/wallpapers/
+  fonts:
+    - family: Magnet
+      fonts:
+        - asset: assets/fonts/OTMagnetArabic-Thin-Trial.ttf
+          weight: 100
+        - asset: assets/fonts/OTMagnetArabic-Light-Trial.ttf
+          weight: 300
+        - asset: assets/fonts/OTMagnetArabic-Regular-Trial.ttf
+          weight: 400
+        - asset: assets/fonts/OTMagnetArabic-Medium-Trial.ttf
+          weight: 500
+        - asset: assets/fonts/OTMagnetArabic-Bold-Trial.ttf
+          weight: 700
+        - asset: assets/fonts/OTMagnetArabic-Black-Trial.ttf
+          weight: 900
+    - family: Inter
+      fonts:
+        - asset: assets/fonts/Inter-Regular.otf
+          weight: 400
+        - asset: assets/fonts/Inter-Medium.otf
+          weight: 500
+        - asset: assets/fonts/Inter-SemiBold.otf
+          weight: 600
+        - asset: assets/fonts/Inter-Bold.otf
+          weight: 700
