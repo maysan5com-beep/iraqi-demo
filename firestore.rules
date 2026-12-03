@@ -1,0 +1,62 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function signedIn() {
+      return request.auth != null;
+    }
+
+    function isSelf(uid) {
+      return signedIn() && request.auth.uid == uid;
+    }
+
+    // User profiles: authenticated users may read public profile fields.
+    // Clients cannot assign privileged roles or edit server-managed counters.
+    match /users/{uid} {
+      allow read: if signedIn();
+      allow create: if isSelf(uid)
+        && request.resource.data.keys().hasOnly([
+          'uid', 'displayName', 'username', 'photoUrl', 'bio', 'createdAt'
+        ])
+        && request.resource.data.uid == uid;
+      allow update: if isSelf(uid)
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly([
+          'displayName', 'photoUrl', 'bio'
+        ]);
+      allow delete: if false;
+    }
+
+    // Chat documents and messages are member-only.
+    match /chats/{chatId} {
+      function isMember() {
+        return signedIn() && request.auth.uid in resource.data.memberIds;
+      }
+      allow read: if isMember();
+      // Chat creation and membership changes must be performed by trusted backend.
+      allow create, update, delete: if false;
+
+      match /messages/{messageId} {
+        function parentChat() {
+          return get(/databases/$(database)/documents/chats/$(chatId)).data;
+        }
+        function chatMember() {
+          return signedIn() && request.auth.uid in parentChat().memberIds;
+        }
+        allow read: if chatMember();
+        // Initial scaffold: message writes are backend-only until validation,
+        // rate limiting, membership checks and abuse controls are implemented.
+        allow create, update, delete: if false;
+      }
+    }
+
+    // Reels are readable to signed-in users. Publishing is backend-mediated
+    // in the initial phase to enforce moderation, upload limits and metadata checks.
+    match /reels/{reelId} {
+      allow read: if signedIn() && resource.data.visibility == 'public';
+      allow write: if false;
+    }
+
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}
